@@ -16,3 +16,5 @@ detailed Email page.
 Refrashing email page.
 ![Screenshot (12)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f3686c40-c5f0-4778-bb97-6275a1b95454)
 
+error Massage.
+![Screenshot (45)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/fe84db20-7e69-47b3-835b-9d7d85f8064b)
