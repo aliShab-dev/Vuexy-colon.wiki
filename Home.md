@@ -18,3 +18,16 @@ Refrashing email page.
 
 error Massage.
 ![Screenshot (45)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/fe84db20-7e69-47b3-835b-9d7d85f8064b)
+
+
+
+ChatApp: 
+main page 
+![Screenshot (52)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/4139f999-0f7c-474b-b3e5-55c4706ce4ae)
+sending massage :
+![Screenshot (56)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f3374a8e-c4e6-485c-a70c-2aa2b9a71620)
+![Screenshot (53)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/91edab6a-e12c-43ef-b70c-674356bab3a8)
+
+contacts Informtion: 
+![Screenshot (54)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/ebe9f7e8-734a-42fc-8188-9563c0b2779b)
+![Screenshot (55)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/099f05c4-5f83-4ba2-828d-1e84915d2863)
