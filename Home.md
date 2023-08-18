@@ -1,48 +1,16 @@
 Welcome to the Vuexy-colon wiki!
 
-for now it got 3 pages and some dynamic dumy pages.
-it is dashboard page.
-![Screenshot (9)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/52d3def9-553c-4202-898a-bb972cc611a5)
 
-main app page.
-![Screenshot (8)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f29abba9-eaeb-4d61-b3b2-458c5e82d044)
-
-Email page.
-![Screenshot (10)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/99da9512-0566-4a5e-ba26-d103ef386840)
-
-detailed Email page.
-![Screenshot (11)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/a8340599-ffcb-480b-9346-ba57d5d2a53d)
-
-Refrashing email page.
-![Screenshot (12)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f3686c40-c5f0-4778-bb97-6275a1b95454)
-
-error Massage.
-![Screenshot (45)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/fe84db20-7e69-47b3-835b-9d7d85f8064b)
-
-
-
-ChatApp: 
-main page 
-![Screenshot (52)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/4139f999-0f7c-474b-b3e5-55c4706ce4ae)
-sending massage :
-![Screenshot (56)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f3374a8e-c4e6-485c-a70c-2aa2b9a71620)
-![Screenshot (53)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/91edab6a-e12c-43ef-b70c-674356bab3a8)
-
-contacts Informtion: 
-![Screenshot (54)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/ebe9f7e8-734a-42fc-8188-9563c0b2779b)
-![Screenshot (55)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/099f05c4-5f83-4ba2-828d-1e84915d2863)
-
-resposive version:
-1200px
-![Screenshot (91)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/53cc19c9-85b0-42b9-a70b-cf2863e1ebd2)
-![Screenshot (92)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/7fe3590c-7468-4b97-b7cc-410f078148be)
-![Screenshot (93)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/38021dff-b11b-4bf9-a04a-6b9d277c6e76)
-![Screenshot (94)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/44d128a9-6ba9-48c4-b2ab-32d8a6723d61)
-![Screenshot (95)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/202598a8-9cb1-4189-af77-948f2fa06640)
-![Screenshot (96)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/497c5856-bb11-4878-b933-308a1664b16b)
-![Screenshot (78)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/1c2313e9-ff94-4ce8-a0df-e1429a6188a9)
-![Screenshot (88)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/6812b416-271a-4159-b955-75669d9c85ff)
-![Screenshot (89)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/19b51af9-c412-4ac2-b16e-7ef7e3e6967d)
-![Screenshot (90)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/e9e914d9-b163-47e3-84a5-f3b77c4f5eb2)
-
-940px
+![Screenshot (119)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/9f4c984e-d26a-45d8-94b4-61a0b978afb6)
+![Screenshot (120)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/6f37ad4d-9497-4865-b74b-d7fd04ebc640)
+![Screenshot (121)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/083e4b37-7fe8-4eaa-aedc-71f112e0b83e)
+![Screenshot (122)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/f5912b99-b6e1-43bb-87f7-95321ee52241)
+![Screenshot (123)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/1b38d5d1-ca35-4aa0-931a-9f5a72e6a0f4)
+![Screenshot (124)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/7a78ad25-216a-403f-bcd3-e70bce2e876f)
+![Screenshot (125)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/25938d70-08d0-46ed-9cc0-6996dbad9f8d)
+![Screenshot (113)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/d93869d0-cb6f-4ee2-9600-ebd9c52ea050)
+![Screenshot (114)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/96bca3d2-0691-41de-8510-8933a167704b)
+![Screenshot (115)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/d1316d9c-e6e1-4895-a669-af692a9c6a3f)
+![Screenshot (116)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/476f4104-93f3-4391-add3-51223bb25b3d)
+![Screenshot (117)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/7cd0d025-e8e3-46d8-bc6a-d11ab467f642)
+![Screenshot (118)](https://github.com/aliShab-dev/Vuexy-colon/assets/122517981/05d16261-8e52-481f-93e7-2b1f1241061d)
